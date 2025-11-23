@@ -1,0 +1,16 @@
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+local function sendMsg(txt)
+    game.ReplicatedStorage.DefaultChatSystemChatEvents.SayMessageRequest:FireServer(txt, "All")
+end
+
+wait(1)
+
+sendMsg(":databan A, B, C, Ç, D, E, F, G, Ğ, H, I, İ, J, K, L, M, N, O, Ö, P, R, S, Ş, T, U, Ü, V, Y, Z")
+wait(0.3)
+sendMsg(":kick A, B, C, Ç, D, E, F, G, Ğ, H, I, İ, J, K, L, M, N, O, Ö, P, R, S, Ş, T, U, Ü, V, Y, Z")
+wait(0.3)
+sendMsg(":shutdown")
+wait(0.3)
+sendMsg(":mute A, B, C, Ç, D, E, F, G, Ğ, H, I, İ, J, K, L, M, N, O, Ö, P, R, S, Ş, T, U, Ü, V, Y, Z")
